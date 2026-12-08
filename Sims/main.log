@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
 Circuit: C:\Users\owend\Desktop\Projects\MicroPlane\Sims\main.net
-Start Time: Sun Dec  6 19:05:40 2026
+Start Time: Mon Dec  7 20:40:33 2026
 Options: method=gear  gmin=1e-10  gshunt=1e-9  reltol=0.01  abstol=1n
 solver = Normal
 Maximum thread count: 16
@@ -35,11 +35,7 @@ Changing Tseed to 1e-09
 Changing Tseed to 1e-15
 Changing Tseed to 1e-08
 Changing Tseed to 1e-16
-Warning: Simulation tolerance relaxed to achieve convergence from 4.8237327173475576e-04 to 4.8237327173475674e-04 seconds.
-Warning: Simulation tolerance relaxed to achieve convergence from 4.8237347879176581e-04 to 4.8237347879176678e-04 seconds.
-Warning: Simulation tolerance relaxed to achieve convergence from 4.8237347879176678e-04 to 4.8237347879176776e-04 seconds.
-Warning: Simulation tolerance relaxed to achieve convergence from 4.8237351751916681e-04 to 4.8237351751916779e-04 seconds.
-Total elapsed time: 22.776 seconds.
+Total elapsed time: 29.800 seconds.
 
 Files loaded:
 C:\Users\owend\Desktop\Projects\MicroPlane\Sims\main.net
