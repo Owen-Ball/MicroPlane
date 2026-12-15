@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
 Circuit: C:\Users\owend\Desktop\Projects\MicroPlane\Sims\main.net
-Start Time: Mon Dec  7 20:40:33 2026
+Start Time: Thu Dec 10 22:02:56 2026
 Options: method=gear  gmin=1e-10  gshunt=1e-9  reltol=0.01  abstol=1n
 solver = Normal
 Maximum thread count: 16
@@ -10,11 +10,11 @@ method = Gear
 gmin = 1e-10
 abstol = 1e-09
 reltol = 0.01
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
 dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
 dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
 dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
 dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
-dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
 dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
 dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
 dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
@@ -27,15 +27,18 @@ dd1: Emission coefficient, N=0.001, too small, this might lead to numerical prob
 dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
 dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
 Per .tran options, skipping operating point for transient analysis.
-Changing Tseed to 1e-11
-Changing Tseed to 1e-13
 Changing Tseed to 1e-10
-Changing Tseed to 1e-14
+Changing Tseed to 1e-12
 Changing Tseed to 1e-09
-Changing Tseed to 1e-15
+Changing Tseed to 1e-13
 Changing Tseed to 1e-08
+Changing Tseed to 1e-14
+Changing Tseed to 1e-07
+Changing Tseed to 1e-15
+Changing Tseed to 1e-06
 Changing Tseed to 1e-16
-Total elapsed time: 29.800 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0401794328098323e-04 to 3.0401794328098421e-04 seconds.
+Total elapsed time: 118.393 seconds.
 
 Files loaded:
 C:\Users\owend\Desktop\Projects\MicroPlane\Sims\main.net
